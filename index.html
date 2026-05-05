@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#7D2826" />
+  <title>Memories Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <div id="introScreen" class="intro-screen">
+    <div class="intro-glow"></div>
+    <button id="envelopeButton" class="envelope-button" type="button" aria-label="Open invitation">
+      <span class="envelope-shell">
+        <span class="envelope-backdrop"></span>
+        <span class="envelope-pattern"></span>
+        <span class="envelope-top-flap"></span>
+        <span class="envelope-front">
+          <span class="envelope-side left"></span>
+          <span class="envelope-side right"></span>
+          <span class="envelope-bottom"></span>
+        </span>
+        <span class="wax-seal" aria-hidden="true">
+          <span id="sealMonogram">A  B</span>
+        </span>
+      </span>
+      <span class="intro-copy">
+        <span id="introEyebrow" class="intro-eyebrow">A keepsake invitation</span>
+        <span id="introPrompt" class="intro-prompt">Tap the envelope to open</span>
+      </span>
+    </button>
+  </div>
+
+  <main id="pageShell" class="page-shell is-hidden">
+    <section id="heroSection" class="hero-section section"></section>
+    <section id="storySection" class="section reveal-block"></section>
+    <section id="detailsSection" class="section reveal-block"></section>
+    <section id="gallerySection" class="section reveal-block"></section>
+    <section id="musicSection" class="section reveal-block"></section>
+    <section id="rsvpSection" class="section reveal-block"></section>
+    <section id="closingSection" class="section reveal-block"></section>
+  </main>
+
+  <audio id="pageAudio" preload="auto"></audio>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
